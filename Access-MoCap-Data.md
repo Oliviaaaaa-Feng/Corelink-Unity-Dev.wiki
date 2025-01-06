@@ -5,7 +5,7 @@ This document records the way of transferring Motion Capture Data.
 - Login to the Google account: frl.optitrack@gmail.com
 - Click the Chrome Remote Desktop extension and you should see the page below:
 
-![Screenshot_2023-10-11_at_19.44.23](uploads/b99a62dbe5dc26eea1939ecd0dc32041/Screenshot_2023-10-11_at_19.44.23.png)
+<img width="917" alt="Screenshot 2025-01-05 at 20 16 05" src="https://github.com/user-attachments/assets/d279eab8-9d72-45cb-b10b-b403ebc84e76" />
 
 - Click the Remote devices Optitrack-FRL, and input the password. Now you should be able to remotely access the MoCap PC.
 
