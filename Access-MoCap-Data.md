@@ -28,7 +28,7 @@ This document records the way of transferring Motion Capture Data.
 
 - Hit 1 on the keyboard, and now you should see the data points from Motive printed on your screen. (Make sure the Motive recording is running at the same time)
 
-![Screenshot_2023-10-11_at_20.01.31](uploads/5af22c988ef4167d46b173f3a0f8fb0b/Screenshot_2023-10-11_at_20.01.31.png)
+<img width="915" alt="Screenshot 2025-01-05 at 20 21 32" src="https://github.com/user-attachments/assets/39620d9e-a9c7-440b-bb60-a2b265191187" />
 
 - Now you can try to receive these data on your computer.
-- For Unity, there is a demo that you can try. Download the [SkeletonVersion.unitypackage](https://dev.hsrn.nyu.edu/vip/ar-vr/corelink-unity-dev/-/tree/main/Motion%20Tracking%20Skeleton%20Version?ref_type=heads) from Gitlab and play it at the same time.
+- For Unity, there is a demo that you can try. Download the [SkeletonVersion.unitypackage](https://dev.hsrn.nyu.edu/vip/ar-vr/corelink-unity-dev/-/tree/main/Motion%20Tracking%20Skeleton%20Version?ref_type=heads) from GitHub and play it at the same time.
