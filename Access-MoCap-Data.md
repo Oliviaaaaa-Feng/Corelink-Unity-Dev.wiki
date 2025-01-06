@@ -11,20 +11,20 @@ This document records the way of transferring Motion Capture Data.
 
 - Open the Motive application and choose the motion tracking recording you want to use.
 
-![Screenshot_2023-10-11_at_19.50.52](uploads/684f46f3469c82da28a116dbb94f9b07/Screenshot_2023-10-11_at_19.50.52.png)
+<img width="376" alt="Screenshot 2025-01-05 at 20 17 14" src="https://github.com/user-attachments/assets/6179d24a-2828-46ae-83ee-5ff4272a7894" />
 
 - Click play at the bottom of the screen to play the recording.
 
-![Screenshot_2023-10-11_at_19.52.03](uploads/9b3df73ee5672b3021ae618d6afce16e/Screenshot_2023-10-11_at_19.52.03.png)
+<img width="915" alt="Screenshot 2025-01-05 at 20 18 13" src="https://github.com/user-attachments/assets/5094bf52-6752-40d9-b474-78fa59d0b319" />
 
 - Open the Visual Studio 2022
 - Open the SampleClient.vcxproj
 
-![Screenshot_2023-10-11_at_19.55.07](uploads/9727532152b9745048ca1d6db192336d/Screenshot_2023-10-11_at_19.55.07.png)
+<img width="911" alt="Screenshot 2025-01-05 at 20 18 57" src="https://github.com/user-attachments/assets/e94d80e7-e05b-4b51-b653-2b474b4122a7" />
 
 - Press the Local Window Debugger on the top, and a shell window will pop up.
 
-![Screenshot_2023-10-11_at_19.55.59](uploads/41ed8d0ded35ab3bc978fda68b70a32d/Screenshot_2023-10-11_at_19.55.59.png)
+<img width="914" alt="Screenshot 2025-01-05 at 20 19 21" src="https://github.com/user-attachments/assets/2dcc3560-0a97-4fe2-8c24-e893726c629b" />
 
 - Hit 1 on the keyboard, and now you should see the data points from Motive printed on your screen. (Make sure the Motive recording is running at the same time)
 
